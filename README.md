@@ -1,1 +1,2 @@
 # diplom.artamonova.ru
+example
